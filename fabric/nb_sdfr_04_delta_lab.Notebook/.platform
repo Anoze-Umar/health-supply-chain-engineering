@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Notebook",
+    "displayName": "nb_sdfr_04_delta_lab"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "cbb31e69-7ade-905b-4971-7b8b3679cd3d"
+  }
+}

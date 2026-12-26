@@ -1,0 +1,14 @@
+[
+  {
+    "name": "dp700_e004",
+    "path": "/Tables",
+    "target": {
+      "type": "OneLake",
+      "oneLake": {
+        "path": "Tables/dp700_e004",
+        "itemId": "625b7ba1-52ad-4cff-a41e-015a2d516de1",
+        "workspaceId": "d34e3c40-c353-4f04-810a-ac563759fb70"
+      }
+    }
+  }
+]

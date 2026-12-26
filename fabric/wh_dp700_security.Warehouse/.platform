@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Warehouse",
+    "displayName": "wh_dp700_security",
+    "description": ""
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "a3a8b1ab-dbb7-aa3e-4eab-37f93ec95233"
+  }
+}

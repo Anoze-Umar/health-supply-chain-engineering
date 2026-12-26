@@ -1,0 +1,11 @@
+expression 'DirectLake - lh_labs' =
+		let
+		    Source = AzureStorage.DataLake("https://onelake.dfs.fabric.microsoft.com/caaca6e4-e5e2-4c77-8315-aac316f54da9/d2f29483-85b1-45ab-9b79-a72e61638aef", [HierarchicalNavigation=true])
+		in
+		    Source
+	lineageTag: cc1ad862-69b7-400e-a715-b66f197467af
+
+	annotation PBI_IncludeFutureArtifacts = False
+
+	annotation PBI_RemovedChildren = [{"remoteItemId":{"analysisServicesObject":{"sourceName":null,"sourceLineageTag":"[dp700_e004].[employees]"}},"objectType":"Table"},{"remoteItemId":{"analysisServicesObject":{"sourceName":null,"sourceLineageTag":"[dp700_e004].[dp700_e008_person_df2]"}},"objectType":"Table"},{"remoteItemId":{"analysisServicesObject":{"sourceName":null,"sourceLineageTag":"[dp700_e004].[departments]"}},"objectType":"Table"},{"remoteItemId":{"analysisServicesObject":{"sourceName":null,"sourceLineageTag":"[dp700_e004].[projects]"}},"objectType":"Table"},{"remoteItemId":{"analysisServicesObject":{"sourceName":null,"sourceLineageTag":"[dp700_e004].[assignments]"}},"objectType":"Table"},{"remoteItemId":{"analysisServicesObject":{"sourceName":null,"sourceLineageTag":"[sdfr].[stg_sales]"}},"objectType":"Table"},{"remoteItemId":{"analysisServicesObject":{"sourceName":null,"sourceLineageTag":"[sdfr].[stg_products]"}},"objectType":"Table"}]
+

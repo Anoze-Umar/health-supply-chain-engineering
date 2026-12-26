@@ -1,0 +1,4 @@
+CREATE USER [hruser@anoze.xyz] FOR EXTERNAL PROVIDER;
+
+
+GO

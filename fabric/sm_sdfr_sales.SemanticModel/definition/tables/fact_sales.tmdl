@@ -1,0 +1,83 @@
+table fact_sales
+	lineageTag: 07d77edf-b4d8-4ad0-8beb-09cb175b5b44
+	sourceLineageTag: [sdfr].[fact_sales]
+
+	column order_id
+		dataType: int64
+		formatString: 0
+		lineageTag: b774ff7d-6948-4af7-9e37-f78203732644
+		sourceLineageTag: order_id
+		summarizeBy: sum
+		sourceColumn: order_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column date_key
+		dataType: int64
+		formatString: 0
+		lineageTag: c6a91b1e-c781-47c9-87fe-f9ff1ca5052a
+		sourceLineageTag: date_key
+		summarizeBy: sum
+		sourceColumn: date_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column customer_sk
+		dataType: int64
+		formatString: 0
+		lineageTag: 6a293561-c4f0-4079-84af-f20344c85aa0
+		sourceLineageTag: customer_sk
+		summarizeBy: none
+		sourceColumn: customer_sk
+
+		annotation SummarizationSetBy = Automatic
+
+	column product_sk
+		dataType: int64
+		formatString: 0
+		lineageTag: b507d839-49a5-4764-a6fb-6a5f9994867f
+		sourceLineageTag: product_sk
+		summarizeBy: none
+		sourceColumn: product_sk
+
+		annotation SummarizationSetBy = Automatic
+
+	column qty
+		dataType: int64
+		formatString: 0
+		lineageTag: 49bd2c69-1036-407d-b557-b0e857d5d737
+		sourceLineageTag: qty
+		summarizeBy: sum
+		sourceColumn: qty
+
+		annotation SummarizationSetBy = Automatic
+
+	column unit_price
+		dataType: double
+		lineageTag: a9a12e22-2baf-4eb3-8e69-9f8643409b1d
+		sourceLineageTag: unit_price
+		summarizeBy: sum
+		sourceColumn: unit_price
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column sales_amount
+		dataType: double
+		lineageTag: b9e5eeeb-1599-4dc9-a24a-3ccfc7e1dbbe
+		sourceLineageTag: sales_amount
+		summarizeBy: sum
+		sourceColumn: sales_amount
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition fact_sales = entity
+		mode: directLake
+		source
+			entityName: fact_sales
+			schemaName: sdfr
+			expressionSource: 'DirectLake - lh_labs'
+

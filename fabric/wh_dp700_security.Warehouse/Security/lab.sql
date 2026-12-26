@@ -1,0 +1,5 @@
+CREATE SCHEMA [lab]
+    AUTHORIZATION [dbo];
+
+
+GO

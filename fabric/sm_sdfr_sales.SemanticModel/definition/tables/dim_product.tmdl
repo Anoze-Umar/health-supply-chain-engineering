@@ -1,0 +1,48 @@
+table dim_product
+	lineageTag: e03654cb-7336-4cb4-8674-6409fc343d1e
+	sourceLineageTag: [sdfr].[dim_product]
+
+	column product_sk
+		dataType: int64
+		formatString: 0
+		lineageTag: d209267e-b1bf-401e-b05c-d772dad660af
+		sourceLineageTag: product_sk
+		summarizeBy: none
+		sourceColumn: product_sk
+
+		annotation SummarizationSetBy = Automatic
+
+	column product_code
+		dataType: string
+		lineageTag: cc28f5f7-2f12-405d-aaea-99fcae78f7b0
+		sourceLineageTag: product_code
+		summarizeBy: none
+		sourceColumn: product_code
+
+		annotation SummarizationSetBy = Automatic
+
+	column product_name
+		dataType: string
+		lineageTag: 60ce8547-dda1-471f-8e75-ecf2b1c5100d
+		sourceLineageTag: product_name
+		summarizeBy: none
+		sourceColumn: product_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column category
+		dataType: string
+		lineageTag: b658f1b7-32cd-4ca2-818d-2dab350dfaa4
+		sourceLineageTag: category
+		summarizeBy: none
+		sourceColumn: category
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_product = entity
+		mode: directLake
+		source
+			entityName: dim_product
+			schemaName: sdfr
+			expressionSource: 'DirectLake - lh_labs'
+

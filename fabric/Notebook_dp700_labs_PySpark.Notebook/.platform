@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Notebook",
+    "displayName": "Notebook_dp700_labs_PySpark"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "3a307a26-e365-bae1-4602-ab57d45bbff0"
+  }
+}

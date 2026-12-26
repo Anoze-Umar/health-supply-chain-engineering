@@ -1,0 +1,8 @@
+relationship 85f23735-f4c5-0612-64a8-e3dd4525f97f
+	fromColumn: fact_sales.customer_sk
+	toColumn: dim_customer.customer_sk
+
+relationship af2de83f-48f1-e952-f25e-afb620026dd1
+	fromColumn: fact_sales.product_sk
+	toColumn: dim_product.product_sk
+
