@@ -20,6 +20,10 @@
 # META   }
 # META }
 
+# MARKDOWN ********************
+
+# Stage step: lands raw extract into sdfr.stg_* (truncate and reload)
+
 # PARAMETERS CELL ********************
 
 extract_file = "sales_night1.csv"
